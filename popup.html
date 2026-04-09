@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClawPod Bot Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="logo">ClawPod</h1>
+      <a href="https://clawpod.app/settings/bot" target="_blank" class="dashboard-link">Open Dashboard</a>
+    </header>
+
+    <div id="no-key" class="message-box" style="display: none;">
+      <p>No API key configured.</p>
+      <a href="#" id="open-options" class="btn btn-primary">Configure API Key</a>
+    </div>
+
+    <div id="loading" class="message-box" style="display: none;">
+      <div class="spinner"></div>
+      <p>Loading instances...</p>
+    </div>
+
+    <div id="error" class="message-box" style="display: none;">
+      <p id="error-message" class="error-text"></p>
+      <button id="retry-btn" class="btn btn-secondary">Retry</button>
+    </div>
+
+    <div id="empty" class="message-box" style="display: none;">
+      <p>No bot instances found.</p>
+      <a href="https://clawpod.app/settings/bot" target="_blank" class="btn btn-primary">Create a Bot</a>
+    </div>
+
+    <div id="instance-list" class="instance-list"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
